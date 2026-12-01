@@ -134,7 +134,14 @@ Formula:
 BMI = \frac{Weight}{Height^2}
 \]'''
 
-weight=float(input("Enter weight (kg):"))
+'''weight=float(input("Enter weight (kg):"))
 height=float(input("Enter height(meter):"))
 bmi=weight/(height**2)
-print("Your BMI",round(bmi,2))
+print("Your BMI",round(bmi,2))'''
+
+#একটি সংখ্যাকে ৫ দিয়ে ভাগ করলে ভাগফল এবং ভাগশেষ বের করো।
+'''num=float(input("Enter the number:"))
+result=num/5
+result2=num%5
+print("ভাগফল:",result)
+print("ভাগশেষ:",result2)'''
