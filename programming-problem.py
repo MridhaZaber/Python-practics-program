@@ -67,6 +67,74 @@ height=float(input("Enter height"))
 area=.5*base*height
 print("Area:",area)'''
 
+#Area of a Circle
+#বৃত্তের ক্ষেত্রফল।
+'''radius=float(input("Enter Radius:"))
+area=3.1416*radius**2
+print("Area:",area)'''
+#Circumference of a Circle
+#
+# 
+# বৃত্তের পরিধি।
+'''radius=float(input("Enter the radius:"))
+circumference=2*3.1416*radius
+print("circumference",circumference)'''
+
+#Volume of a Cube
+#ঘনকের আয়তন।
+
+'''side=float(input("Enter side:"))
+volume=side**3
+print("Volume of Cume:",volume)'''
+
+#Simple Interest
+#সরল সুদ বের করা।
+
+'''p=float(input("Enter Principal:"))
+r=float(input("Enter Rate:"))
+t=float(input("Enter Time:"))
+si=(p*r*t)/100'''
+
+#Celsius to Fahrenheit
+
+'''celsius=float(input("Enter Celsius:"))
+fahrenhit=(celsius*9/5)*32
+print("Farenhite",fahrenhit)'''
+
+#. Kilometer to Meter
+'''km=float(input("Enter the kilomiter"))
+miter=km*1000
+print("Miter:",miter)'''
+
+#Hours to Seconds
+
+'''hours=float(input("Enter Hours:"))
+seconds=hours*60*60
+print("Seconds:",seconds)'''
+#Calculate Total Bill
+'''price=float(input("Enter product price:"))
+quantity=float(input("Enter Quantity"))
+total_bill=price*quantity
+print("Total bill",total_bill)''' 
 
 
+#Calculate Discount
+'''price=float(input("Enter product price"))
+discount_parcentage=float(input("Enter discount parcentage"))
+discount=(price*discount_parcentage)/100
+final_price=price-discount
+print("Discount amount:",discount)
+print("Final price",final_price)'''
 
+'''Calculate BMI
+BMI = Body Mass Index
+
+Formula:
+\[
+BMI = \frac{Weight}{Height^2}
+\]'''
+
+weight=float(input("Enter weight (kg):"))
+height=float(input("Enter height(meter):"))
+bmi=weight/(height**2)
+print("Your BMI",round(bmi,2))
