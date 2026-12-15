@@ -178,7 +178,8 @@ else:
     print("Invalid number")'''
     
 
-#22. Largest of Three Numbers
+#22. Largest of Three 
+# Numbers
 
 '''a=int(input("Enter first number:"))
 b=int(input("Enter Second number:"))
@@ -190,3 +191,31 @@ elif b>=a and b>=c:
     print("Largest number is b",b)
 else:
     print("Largest number is c", c)'''
+    
+    
+    
+    
+    
+    #23. Day Calculator
+#------------------
+'''day=int(input("Enter day number(1-7):"))
+
+if day==1:
+    print("Satarday")
+elif day==2:
+    print("Sunday")
+elif day==3:
+    print("Monday")
+elif day==4:
+    print("Tuesday")
+elif day==5:
+    print("Wednesday")
+elif day==6:
+    print("Thrusday")
+elif day==7:
+    print("Friday")
+else:
+    print("Invalid day")'''
+    
+        
+    
