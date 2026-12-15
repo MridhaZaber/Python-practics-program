@@ -217,5 +217,36 @@ elif day==7:
 else:
     print("Invalid day")'''
     
+    #24. Month Calculator
+    
+month=int(input("Enter month number (1-12):"))
+
+if month==1:
+    print("January")
+elif month==2:
+    print("Februrary")
+elif month==3:
+    print("March")
+elif month==4:
+    print("April")
+elif month==5:
+    print("May")
+elif month==6:
+    print("June")
+elif month==7:
+    print("July")
+elif month==8:
+    print ("August")
+elif month==9:
+    print("Septembar")
+elif month==10:
+    print("October")
+elif month==11:
+    print("Novembar")
+elif month==12:
+    print("Decembar")
+else:
+    print("Invalid month")        
+    
         
     
