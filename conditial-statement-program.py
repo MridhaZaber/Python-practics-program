@@ -219,7 +219,7 @@ else:
     
     #24. Month Calculator
     
-month=int(input("Enter month number (1-12):"))
+'''month=int(input("Enter month number (1-12):"))
 
 if month==1:
     print("January")
@@ -246,7 +246,149 @@ elif month==11:
 elif month==12:
     print("Decembar")
 else:
-    print("Invalid month")        
+    print("Invalid month") '''
     
-        
+#25. Electricity Bill Calculator
+'''units= int(input("Enter electricity ubits:"))
+if units<0:
+    print("Invalid Units")
+elif units <=100:
+    bill =units*5
+    print("Electricity Bill:" , bill,"TK")
+elif units <=200:
+    bill=units*7
+    print("Electricity Bill:", bill, "TK")
     
+else:
+    bill=units*10
+    print("Elctricity bill :", bill ,"TK")'''
+    
+           
+    #26. Temperature Category
+    
+'''temperature=float (input("Enter temperature:"))
+if temperature<10:
+    print("Very Cold")
+elif temperature<=20:
+    print("Cold")
+elif temperature <=30:
+    print ("Normal")
+else:
+    print("Very Hot") '''
+    
+    
+  #27. Simple Calculator
+  
+'''num1=float(input("Enter First Number:"))
+num2=float(input("Enter Second Number:"))
+operator=input("Enter operator(+,-,*,/):")
+
+if operator == "+":
+    print("Result:", num1+num2)
+elif operator == "-":
+    print ("Result:",num1-num2)
+elif operator =="*":
+    print("Result:",num1*num2)
+elif operator=="/":
+    print("Result:",num1/num2)
+else:
+    print("Invalid operator")  '''   
+    
+    #28. Age Category
+    
+'''age=int(input("Enter your age:"))
+if age<0:
+    print("Invalid age")
+elif age<=12:
+    print("Child")
+elif age<=19:
+    print("Teemager")
+elif age<=59:
+    print("Adult")
+else:
+    print("Senior Citizen")'''
+    
+    
+#
+#29. Traffic Signal
+'''color=input("Enter traffic light color:").lower()
+if color =="red":
+    print("Stop")
+elif color == "yellow":
+    print("Wait")
+elif color =="green":
+    print("Go")
+else:
+    print("Invalid traffic signals")'''
+    
+#30. Number Range
+
+'''num=int(input("Enter a number:"))
+if num<0:
+    print("Nagitive Number")
+elif num<=10:
+    print("Small Number")
+elif num<=50:
+    print("Medium number")
+elif num <=100:
+    print("Larger Number")
+else:
+    print("Very Large Number")  '''
+    
+#31. Login System
+
+'''username=input("Enter username:")
+if username == "admin":
+    password= input("Enter password:")
+    if password == "12345":
+        print("Welcome Admin")
+    else:print("Wrong Password")
+    
+else:
+    print("Wrong username")'''
+    
+    #32. ATM Withdrawal
+    
+'''balance=float(input("Enter account balace:"))
+amount=float(input("Enter withdrawal amount:"))
+if amount >0:
+    if amount <=balance:
+        balance=balance-amount
+        print("Withdrawal Successfully")
+        print("Remaining Balance:", balance)
+    else:
+        print("Insufficient Balance")
+else:
+    print("Invalid Withdrawal Amount")'''
+    
+    #33. Admission Eligibility
+'''ssc_result=input("Did you pass SSC? (yes/no)")
+if ssc_result =="yes":
+    gpa=float(input("Enter your GPA:"))
+    if gpa >=4.00:
+        print("Eligible for Admission")
+    else:
+        print("Gpa is too low")
+else:print("Not Eligible for Admission")'''
+
+#34. Driving License
+'''age=int(input("Enter your age:"))
+if age>=18:
+    test=input("Did you pass driving test> (yes/no)").lower()
+    if test =="yes":
+        print("Eligiable for driving License")
+    else:
+        print("You must pass the driving test")
+else:
+    print("Age is not eligible")'''
+    
+    #35. Bank Loan
+'''salary=float(input("Enter monthly salary:"))
+if salary >=30000:
+    age=int(input("Enter your age:"))
+    if age >=21:
+        print("Eligible for bank load")
+    else:
+        print("Age Requirment Not Met")
+else:
+    print("Salary Requirment Not Met")'''
