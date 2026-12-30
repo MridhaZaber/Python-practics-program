@@ -392,3 +392,82 @@ if salary >=30000:
         print("Age Requirment Not Met")
 else:
     print("Salary Requirment Not Met")'''
+    
+#     36. Online Shopping
+# -------------------
+
+'''product_available=input("Is product available? (yes/no):").lower();
+if product_available == "yes":
+    balance=float(input("Enter your balance:"));
+    price=float(input("Enter product price:"));
+    if balance>=price:
+        print("Purchase Successful");
+        print("Remaining Balance:",balance-price);
+    else:
+        print("Insuficient Balance");
+else:
+    print("Product is out of stock")'''
+    
+#     37. Exam Result
+# ---------------
+
+'''marks=int(input("Enter your marks: "));
+if marks >=33:
+    if marks>=80:
+        print("Excellent");
+    else:
+        print("Pass")
+else:
+    print("Fail")'''
+    
+    
+# 38. Triangle Validation
+# -----------------------
+
+'''a=float(input("Enter first side:"))
+b=float(input("Enter second side:"))
+c=float(input("Enter third side:"))
+
+if a>0 and b>0 and c>0:
+    if a+b>c and a+c>b and b+c>a:
+        if a==b and b==c:
+            print("Equilateral Triangle")
+        else:print("Valid Triangle")
+    else:
+        print("Invalid Triangle")
+else:
+    print("Sides mus be positive")'''
+  
+  
+  
+# 39. Username Validation
+# -----------------------
+
+'''username=input("Enter username:")
+
+if username !='':
+    if len (username) >=5:
+        print("Valid Username")
+    else:
+        print("User name mus contain ar least 5 characters")
+else:
+    print("Username cannot be empty")'''
+      
+
+# 40. Discount System
+# -------------------
+
+'''amount = float(input("Enter shopping amount: "))
+member = input("Are you a premium member? (yes/no): ").lower()
+if member == "yes":
+    discount = amount * 0.20
+elif amount >= 5000:
+    discount = amount * 0.10
+else:
+    discount = 0
+total = amount - discount
+print("Discount:", discount)
+print("Final Amount:", total)'''
+
+    
+    
